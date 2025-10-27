@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<head>
+    <html lang = "zh-CN">
+      <meta charset="UTF-8">
+      <title>ReferImage</title>
+      <style>
+        h1{
+            font-size: 20px;
+            color: black;
+            background-color: aliceblue
+        }
+          p{
+              font-size: 16px;
+              color: black;
+              background-color: aliceblue;
+          }
+          /* a部分 hover visted link*/
+          a:link{
+            color:  #782522;   
+            font-size: 20  px;
+            text-decoration: none;
+          }
+          a:link{
+           color:  #782522;   
+           font-size: 20  px;
+           text-decoration: none;
+          }
+
+          a:hover{
+           color:rgb(222, 137, 26);
+           background-color: rgba(46, 55, 226, 0.83);
+           text-decoration: solid;  
+           }
+          a:visited{
+              color: #999999;
+          }
+         
+         
+         
+         
+         
+          a:checked{
+            color: blue;
+            background-color: wheat;
+          }
+          
+
+        
+
+          /* 图片 */
+          
+          
+          
+
+        /* 排版  相对位置与绝对位置 */
+          body {
+        position: relative; 
+        min-height: 100vh;  
+        }
+        .form-container{
+        position: absolute; 
+        top: 0;
+        right: 0;
+   
+        }   
+
+      </style>
+
+      </head>
+   
+<body>
+    <!--  左边为图片  -->
+    <h1>Find a picture you like</h1>
+    <a href = "#1">Watch SeaWew     &ensp;</a> 
+    <a href = "#2">Watch SunSet &ensp;</a>
+    <a href = "#3">Watch Canmera &ensp;</a>
+    <a href = "#4">Watch Cat &ensp;</a>
+    <a href = "#5">Watch Beach </a> 
+
+
+    <a name ="1"> </a>
+    <p >SeaMew</p>
+    <img   class = " img-picture"  src = "./AddPicture/SeaMew.png"  alt="ShenZhen  Futian SeaMew">
+
+    <a name ="2"> </a>
+    <p>SunSet</p>
+    <img  class = " img-picture"  src = "./AddPicture/SunSet.png"  alt="ShenZhen Baoan SunSet">
+
+    <a name ="3"> </a>
+    <p>Camera</p>
+    <img  class = " img-picture"  src ="./AddPicture/Camera.png" alt="Chongqing Museum">
+
+    <a name ="4"> </a>
+    <p >Cat</p>
+    <img class = " img-picture" src = "./AddPicture/Cat.png "    alt="Chongqing Wild  Cat"> 
+
+    <a name ="5"> </a>
+    <p>Peaceful  Beach</p>
+    <img class = " img-picture"  src = "./AddPicture/Beach.jpg"  alt="SanWei Beach">
+
+ <!--   右边表单 value 传给后台  -->
+    <form class = "form-container"  action= "https://www.booking.com/index.zh-cn.html?"  > 
+
+        <!-- input 输入框  User Name --> 
+         <label for = "user-name">
+        User Name:<input type =" " id ="user-name"  name = "usName" maxlength="10" ><br>
+        </label>
+
+        <!-- Choose Gender -->
+          Choose Gender:</label>
+        <label >
+            <input  id=" gender"    type ="radio" name = "gender" value="male"  >man
+         </label>
+
+         <label>
+                  <input  id=" gender"    type = "radio" name = "gender" value = "female"   >women<br>
+          </label>
+
+        <!-- Account -->             
+         <label >           
+               Account:<input id = "account" type=" text" name ="AC" > <br>
+          </label> 
+        <!-- checkbox Travel Preference  -->
+         Travel Preference:
+          <label >
+              <input id="hobby" type = "radio" name = "hobby" value="singal" >singal
+          </lable>
+
+          <label>
+              <input id="hobby" type ="radio"  name = "hobby" value=" mutipy">mutipy<br>
+          </label>
+        
+
+        <!-- Self-description -->
+         <label>
+        Self-description:
+        <br>
+        <textarea name = "other" cols  = "24" row = "30" > </textarea>
+         <br>
+         </label>
+
+        <!-- 下拉框Select a Nantion -->
+         Select a Nantion:<select value = "place">
+            <option value ="CN" selected> China </option>
+            <option value ="UK"> UK</option>
+            <option value= "JAP ">Japan</option>
+            <option value= "Kor"> Koran </option>
+            <option value= "SIP"> Singapore</option>
+            <br>
+         </select> 
+
+          <!-- 按钮 -->
+           <br>
+            <button  class = "comfirm"> 确认 </button>
+            <button  class = "re-write"  type ="reset" > 重置 </button>
+            <button  class = "check" type ="button"> 检测账户是否被注册</button>
+
+    
+    </form>
+
+</body >
+
+</html>
+
+
+
+
+
+
